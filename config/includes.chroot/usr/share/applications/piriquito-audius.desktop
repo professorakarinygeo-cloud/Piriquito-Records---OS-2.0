@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Audius
+Exec=firefox-esr https://audius.co
+Icon=audio-x-generic
+Categories=AudioVideo;
+Terminal=false
