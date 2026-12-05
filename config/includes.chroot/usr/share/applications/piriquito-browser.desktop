@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Piriquito Browser
+Exec=firefox-esr
+Icon=web-browser
+Categories=Network;WebBrowser;
+Terminal=false
