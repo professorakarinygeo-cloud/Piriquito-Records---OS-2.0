@@ -1,4 +1,6 @@
 [Desktop Entry]
 Type=Application
-Name=Piriquito Wallpaper
-Exec=sh -c "sleep 4; xfconf-query -c xfce4-desktop -l | grep '/last-image$' | while read -r p; do xfconf-query -c xfce4-desktop -p \"$p\" -s /usr/share/backgrounds/piriquito.svg; done"
+Name=Piriquito Wallpapers - primeira inicialização
+Exec=sh -c 'sleep 3; xfconf-query -c xfce4-desktop -l | grep "/last-image$" | while IFS= read -r key; do current=$(xfconf-query -c xfce4-desktop -p "$key" 2>/dev/null); if [ ! -f "$current" ]; then if [ -f /usr/share/backgrounds/moscou.jpg ]; then img=/usr/share/backgrounds/moscou.jpg; else img=/usr/share/backgrounds/piriquito.svg; fi; xfconf-query -c xfce4-desktop -p "$key" -s "$img"; fi; done'
+Terminal=false
+X-GNOME-Autostart-enabled=true
