@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Piriquito Art
+Exec=gimp
+Icon=applications-graphics
+Categories=Graphics;
+Terminal=false
