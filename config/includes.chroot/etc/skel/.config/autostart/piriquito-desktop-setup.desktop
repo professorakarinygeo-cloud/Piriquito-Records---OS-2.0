@@ -1,0 +1,5 @@
+[Desktop Entry]
+Type=Application
+Name=Piriquito Desktop Setup
+Exec=sh /usr/share/piriquito/desktop-setup.sh
+Terminal=false
