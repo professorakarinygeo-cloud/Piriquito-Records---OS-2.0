@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Piriquito Paint
+Comment=Desenho local
+Exec=python3 /usr/share/piriquito-lite/paint.py
+Icon=applications-graphics
+Terminal=false
+Categories=Graphics;

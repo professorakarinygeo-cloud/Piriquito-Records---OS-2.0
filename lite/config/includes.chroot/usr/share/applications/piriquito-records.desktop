@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Piriquito Records - App
+Exec=python3 /usr/share/piriquito-lite/records.py
+Icon=multimedia-audio-player
+Terminal=false
+Categories=AudioVideo;Audio;

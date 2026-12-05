@@ -1,0 +1,5 @@
+[Desktop Entry]
+Type=Application
+Name=Piriquito Lite inicialização
+Exec=sh -c 'xfconf-query -c xfce4-desktop -p /backdrop/screen0/monitor0/workspace0/last-image -n -t string -s /usr/share/backgrounds/piriquito-lite.svg 2>/dev/null || true; xfdesktop --reload 2>/dev/null || true'
+OnlyShowIn=XFCE;

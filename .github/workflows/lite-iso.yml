@@ -1,0 +1,25 @@
+name: Piriquito OS Lite ISO
+on:
+  workflow_dispatch:
+  push:
+    branches: [piriquito-os-lite]
+    paths:
+      - 'lite/**'
+      - '.github/workflows/lite-iso.yml'
+jobs:
+  build-lite:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - name: Dependencias
+        run: sudo apt-get update && sudo apt-get install -y live-build
+      - name: Gerar ISO Lite
+        run: bash lite/build-lite.sh
+      - name: Publicar ISO
+        uses: actions/upload-artifact@v4
+        with:
+          name: Piriquito-OS-Lite-ISO
+          path: lite/Piriquito-OS-Lite.iso
+          if-no-files-found: error
+          retention-days: 7
