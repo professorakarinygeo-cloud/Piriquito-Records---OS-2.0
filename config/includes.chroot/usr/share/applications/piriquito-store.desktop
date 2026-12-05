@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Piriquito Apps
+Exec=synaptic
+Icon=system-software-install
+Categories=System;
+Terminal=false
