@@ -1,0 +1,11 @@
+#!/bin/sh
+choice=$(zenity --list --title="Piriquito Hub" --text="Escolha um aplicativo" --column="Aplicativo" "Piriquito Records" "Navegador" "Studio de áudio" "Editor de imagens" "Editor de vídeo" "Arquivos" "YouTube Studio") || exit 0
+case "$choice" in
+"Piriquito Records") exec firefox-esr https://piriquito-records-future.vercel.app;;
+"Navegador") exec firefox-esr;;
+"Studio de áudio") exec audacity;;
+"Editor de imagens") exec gimp;;
+"Editor de vídeo") exec shotcut;;
+"Arquivos") exec thunar;;
+"YouTube Studio") exec firefox-esr https://studio.youtube.com;;
+esac
