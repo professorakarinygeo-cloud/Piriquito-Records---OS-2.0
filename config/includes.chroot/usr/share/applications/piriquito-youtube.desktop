@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=YouTube Studio
+Exec=firefox-esr https://studio.youtube.com
+Icon=video-x-generic
+Categories=AudioVideo;
+Terminal=false
