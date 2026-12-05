@@ -1,7 +1,7 @@
 [Desktop Entry]
 Type=Application
 Name=Piriquito Records
-Exec=firefox-esr https://piriquito-records-future.vercel.app
+Exec=/usr/bin/python3 /usr/share/piriquito/records.py
 Icon=applications-multimedia
 Categories=AudioVideo;
 Terminal=false
