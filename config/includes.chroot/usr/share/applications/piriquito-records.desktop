@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Piriquito Records
+Exec=firefox-esr https://piriquito-records-future.vercel.app
+Icon=applications-multimedia
+Categories=AudioVideo;
+Terminal=false
