@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Piriquito Video
+Exec=shotcut
+Icon=video-x-generic
+Categories=AudioVideo;
+Terminal=false
