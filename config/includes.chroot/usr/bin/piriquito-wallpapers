@@ -1,0 +1,14 @@
+#!/bin/sh
+base=/usr/share/backgrounds
+choice=$(zenity --list --title="Personalização - Papéis de parede" --column="Fundo" "Moscou" "Paris" "Neon" "Personalizado") || exit 0
+case "$choice" in
+Moscou) img="$base/moscou.jpg";;
+Paris) img="$base/paris.jpg";;
+Neon) img="$base/piriquito.svg";;
+Personalizado) img=$(zenity --file-selection --title="Escolha uma imagem") || exit 0;;
+esac
+if [ ! -f "$img" ]; then zenity --error --text="Imagem ainda não instalada."; exit 1; fi
+mkdir -p "$HOME/.local/share/piriquito"
+cp "$img" "$HOME/.local/share/piriquito/$(basename "$img")" || exit 1
+img="$HOME/.local/share/piriquito/$(basename "$img")"
+xfconf-query -c xfce4-desktop -l | grep '/last-image$' | while IFS= read -r p; do xfconf-query -c xfce4-desktop -p "$p" -s "$img"; done
