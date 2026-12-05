@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Piriquito Studio
+Exec=audacity
+Icon=audio-x-generic
+Categories=AudioVideo;
+Terminal=false
