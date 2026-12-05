@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Piriquito Hub
+Exec=sh /usr/bin/piriquito-hub
+Icon=applications-other
+Categories=Utility;
+Terminal=false
